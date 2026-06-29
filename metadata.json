@@ -1,0 +1,6 @@
+{
+  "name": "GlassMD",
+  "description": "A fluid, MIUIX-inspired liquid-glass Markdown editor with live preview, full-text search, auto-archiving, and PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
